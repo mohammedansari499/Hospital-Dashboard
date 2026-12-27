@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: DOCKERHUB_USER/hospital-frontend:1.0
+          image: mohammedansari01/hospital-frontend:v1
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
